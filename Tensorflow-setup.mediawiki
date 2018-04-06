@@ -1,0 +1,44 @@
+install python 3.6
+
+create virtual environment
+```
+virtualenv -p /usr/local/bin/python3.6 tensorflow
+```
+
+source activate
+```
+source tensorflow/bin/activate
+```
+
+install tensorflow
+```
+pip install tensorflow
+```
+
+optional(install jupyter)
+```
+pip install jupyter
+```
+
+then launch jupyter
+```
+jupyter notebook
+```
+click new and select python3
+  it show you cell box for python interpreter
+  then excute the blow code
+```
+import tensorflow as tf
+hello = tf.constant('Hello, TensorFlow!')
+sess = tf.Session()
+print(sess.run(hello))
+```
+excute cell shift + enter
+expected output:
+```
+Hello, TensorFlow!
+```
+this output will appear you install tensorflow with jupyter correctly
+
+
+
